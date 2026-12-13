@@ -147,10 +147,8 @@ seguranca-da-informacao/
 ├── wordlists/
 │   ├── senhas-comuns.txt          # Wordlist para força bruta
 │   └── usuarios-comuns.txt        # Lista de usuários comuns
-├── evidence/                      # Pasta para evidências forenses
 ├── RELATORIO-AUDITORIA.md         # Análise forense completa
 ├── POLITICA-USO-ACEITAVEL.md      # Política institucional
-├── PLANO-TREINAMENTO.md           # Capacitação de usuários
 ├── DIAGRAMA-ARQUITETURA.md        # Diagramas técnicos
 ├── TROUBLESHOOTING-WINDOWS.md     # Soluções para Windows
 └── README.md                      # Este arquivo
@@ -295,12 +293,8 @@ Veja **[TROUBLESHOOTING-WINDOWS.md](TROUBLESHOOTING-WINDOWS.md)** para soluçõe
 ### Documentos Principais
 - **[RELATORIO-AUDITORIA.md](RELATORIO-AUDITORIA.md)** - Análise de 6 vulnerabilidades, forense digital, cadeia de custódia
 - **[POLITICA-USO-ACEITAVEL.md](POLITICA-USO-ACEITAVEL.md)** - Regras de uso dos laboratórios
-- **[PLANO-TREINAMENTO.md](PLANO-TREINAMENTO.md)** - Capacitação para professores e alunos
 - **[DIAGRAMA-ARQUITETURA.md](DIAGRAMA-ARQUITETURA.md)** - Topologia, fluxos e matrizes de risco
-
-### Guias de Uso
-- **[SETUP-UBUNTU.md](SETUP-UBUNTU.md)** - Instalação detalhada no Ubuntu
-- **[ROTEIRO-APRESENTACAO.md](ROTEIRO-APRESENTACAO.md)** - Roteiro completo para apresentação em sala
+- **[TROUBLESHOOTING-WINDOWS.md](TROUBLESHOOTING-WINDOWS.md)** - Soluções para Windows
 
 ## Suporte
 
